@@ -1,0 +1,290 @@
+{
+  "contract": "ScopeCover",
+  "version": "1.0.0",
+  "chainId": 61997,
+  "contractAddress": "0xc08A88F72D6cFD624896665CEce171f6d1509211",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0xc08A88F72D6cFD624896665CEce171f6d1509211",
+  "sourceSha256": "fa0a84bd960c81186b6352a628e701d1a3f3437905bb6466ae319fe408529fca",
+  "matchingDeployedSource": true,
+  "syntheticInputsOnly": true,
+  "transactionValue": "0",
+  "basicDemo": {
+    "opened": {
+      "stage": "covered-open",
+      "method": "open_case",
+      "operationHash": "77534bb15e6bb10e7430bf917841a9520c00cd8cd330219b8f1a55ef9e805525",
+      "contractAddress": "0xc08A88F72D6cFD624896665CEce171f6d1509211",
+      "sourceSha256": "fa0a84bd960c81186b6352a628e701d1a3f3437905bb6466ae319fe408529fca",
+      "txHash": "0xd37c53ffa66ce212e74a2b45ae4919c5083a2e4fcb5f2275a9f48619aab730d9",
+      "txUrl": "https://explorer-studio-dev.genlayer.com/tx/0xd37c53ffa66ce212e74a2b45ae4919c5083a2e4fcb5f2275a9f48619aab730d9",
+      "successful": true,
+      "intentionalGuardRejection": false,
+      "assertionsPassed": true,
+      "observedAt": "2026-12-03T00:05:21.522Z",
+      "observation": {
+        "accepted_plan": null,
+        "attempts": 0,
+        "case_hash": "0c32807692f72fa77619b36f5ec2faa63e74ae77544e61c93c77fe717b1ce01b",
+        "consumed": false,
+        "locked": {
+          "candidates": [
+            {
+              "name": "Build report",
+              "text": "Complete standalone CI build report, run BUILD-A, with its own independently produced output. npm run build finished. Exit code 0. No tests were executed or reported in this artifact. This build-only report is explicitly not a test report and does not state that any tests passed. It uses no output from the separate test run."
+            },
+            {
+              "name": "Test report",
+              "text": "Complete standalone CI test report, run TEST-B, with its own independently produced output. All 12 tests passed, 0 failed. npm run build was not invoked in this test run; this test-only report explicitly contains no build result. It uses no output from the separate build run."
+            }
+          ],
+          "id": 0,
+          "owner": "0xaea64aa44547b65f5b5a846a27df72d05c814c8f",
+          "purpose": "Review two supplied CI reports for technical acceptance",
+          "requirements": [
+            "The supplied build report states npm run build exited with code zero.",
+            "The supplied test report states all 12 tests passed with no failures."
+          ]
+        },
+        "receipt": null,
+        "receipt_hash": null,
+        "status": "OPEN"
+      }
+    },
+    "assessed": {
+      "stage": "covered-assess",
+      "method": "assess",
+      "operationHash": "5545a6fdd059526247a25f58e11b9df211c1e02c932e295b9a0fb48cdc534d38",
+      "contractAddress": "0xc08A88F72D6cFD624896665CEce171f6d1509211",
+      "sourceSha256": "fa0a84bd960c81186b6352a628e701d1a3f3437905bb6466ae319fe408529fca",
+      "txHash": "0x330c21ae67d2762881b09ca1187a161fb067aadbe58925e920f119fc6e1b42aa",
+      "txUrl": "https://explorer-studio-dev.genlayer.com/tx/0x330c21ae67d2762881b09ca1187a161fb067aadbe58925e920f119fc6e1b42aa",
+      "successful": true,
+      "intentionalGuardRejection": false,
+      "assertionsPassed": true,
+      "observedAt": "2026-12-03T00:06:14.101Z",
+      "observation": {
+        "case": {
+          "accepted_plan": null,
+          "attempts": 1,
+          "case_hash": "0c32807692f72fa77619b36f5ec2faa63e74ae77544e61c93c77fe717b1ce01b",
+          "consumed": false,
+          "locked": {
+            "candidates": [
+              {
+                "name": "Build report",
+                "text": "Complete standalone CI build report, run BUILD-A, with its own independently produced output. npm run build finished. Exit code 0. No tests were executed or reported in this artifact. This build-only report is explicitly not a test report and does not state that any tests passed. It uses no output from the separate test run."
+              },
+              {
+                "name": "Test report",
+                "text": "Complete standalone CI test report, run TEST-B, with its own independently produced output. All 12 tests passed, 0 failed. npm run build was not invoked in this test run; this test-only report explicitly contains no build result. It uses no output from the separate build run."
+              }
+            ],
+            "id": 0,
+            "owner": "0xaea64aa44547b65f5b5a846a27df72d05c814c8f",
+            "purpose": "Review two supplied CI reports for technical acceptance",
+            "requirements": [
+              "The supplied build report states npm run build exited with code zero.",
+              "The supplied test report states all 12 tests passed with no failures."
+            ]
+          },
+          "receipt": {
+            "attempt": 1,
+            "case_hash": "0c32807692f72fa77619b36f5ec2faa63e74ae77544e61c93c77fe717b1ce01b",
+            "decision": "COVERED",
+            "inspected_bytes": 2135,
+            "model": {
+              "matrix": [
+                [
+                  "FULFILLS",
+                  "DOES_NOT"
+                ],
+                [
+                  "DOES_NOT",
+                  "FULFILLS"
+                ]
+              ],
+              "whole_set": "COMPLETE"
+            },
+            "plan": {
+              "assignment": [
+                0,
+                1
+              ],
+              "complete": true
+            },
+            "prompt_hash": "7c2fa5338a01e038cf2d99b9f4fa77e85c9e55769a46e029dbd6dcd1229b38c6",
+            "schema": "scopecover-v1",
+            "truncated": false
+          },
+          "receipt_hash": "25270e145384b77575be75ce377f0a0b51337b15c07cdd43190c967e2a2a5af4",
+          "status": "COVERED"
+        },
+        "retained": {
+          "attempt": 1,
+          "case_hash": "0c32807692f72fa77619b36f5ec2faa63e74ae77544e61c93c77fe717b1ce01b",
+          "decision": "COVERED",
+          "inspected_bytes": 2135,
+          "model": {
+            "matrix": [
+              [
+                "FULFILLS",
+                "DOES_NOT"
+              ],
+              [
+                "DOES_NOT",
+                "FULFILLS"
+              ]
+            ],
+            "whole_set": "COMPLETE"
+          },
+          "plan": {
+            "assignment": [
+              0,
+              1
+            ],
+            "complete": true
+          },
+          "prompt_hash": "7c2fa5338a01e038cf2d99b9f4fa77e85c9e55769a46e029dbd6dcd1229b38c6",
+          "schema": "scopecover-v1",
+          "truncated": false
+        }
+      }
+    },
+    "accepted": {
+      "stage": "covered-accept",
+      "method": "accept_plan",
+      "operationHash": "0eb81cb95bd18d463c432f07492f39532d541ac6fe9d9e630786a9d60b0caebb",
+      "contractAddress": "0xc08A88F72D6cFD624896665CEce171f6d1509211",
+      "sourceSha256": "fa0a84bd960c81186b6352a628e701d1a3f3437905bb6466ae319fe408529fca",
+      "txHash": "0x07cf267227bc5c58fa39db4e26bf3f308679f6d6e8352adac67458b62b67f830",
+      "txUrl": "https://explorer-studio-dev.genlayer.com/tx/0x07cf267227bc5c58fa39db4e26bf3f308679f6d6e8352adac67458b62b67f830",
+      "successful": true,
+      "intentionalGuardRejection": false,
+      "assertionsPassed": true,
+      "observedAt": "2026-12-03T00:07:41.829Z",
+      "observation": {
+        "case": {
+          "accepted_plan": [
+            0,
+            1
+          ],
+          "attempts": 1,
+          "case_hash": "0c32807692f72fa77619b36f5ec2faa63e74ae77544e61c93c77fe717b1ce01b",
+          "consumed": true,
+          "locked": {
+            "candidates": [
+              {
+                "name": "Build report",
+                "text": "Complete standalone CI build report, run BUILD-A, with its own independently produced output. npm run build finished. Exit code 0. No tests were executed or reported in this artifact. This build-only report is explicitly not a test report and does not state that any tests passed. It uses no output from the separate test run."
+              },
+              {
+                "name": "Test report",
+                "text": "Complete standalone CI test report, run TEST-B, with its own independently produced output. All 12 tests passed, 0 failed. npm run build was not invoked in this test run; this test-only report explicitly contains no build result. It uses no output from the separate build run."
+              }
+            ],
+            "id": 0,
+            "owner": "0xaea64aa44547b65f5b5a846a27df72d05c814c8f",
+            "purpose": "Review two supplied CI reports for technical acceptance",
+            "requirements": [
+              "The supplied build report states npm run build exited with code zero.",
+              "The supplied test report states all 12 tests passed with no failures."
+            ]
+          },
+          "receipt": {
+            "attempt": 1,
+            "case_hash": "0c32807692f72fa77619b36f5ec2faa63e74ae77544e61c93c77fe717b1ce01b",
+            "decision": "COVERED",
+            "inspected_bytes": 2135,
+            "model": {
+              "matrix": [
+                [
+                  "FULFILLS",
+                  "DOES_NOT"
+                ],
+                [
+                  "DOES_NOT",
+                  "FULFILLS"
+                ]
+              ],
+              "whole_set": "COMPLETE"
+            },
+            "plan": {
+              "assignment": [
+                0,
+                1
+              ],
+              "complete": true
+            },
+            "prompt_hash": "7c2fa5338a01e038cf2d99b9f4fa77e85c9e55769a46e029dbd6dcd1229b38c6",
+            "schema": "scopecover-v1",
+            "truncated": false
+          },
+          "receipt_hash": "25270e145384b77575be75ce377f0a0b51337b15c07cdd43190c967e2a2a5af4",
+          "status": "ACCEPTED"
+        },
+        "accepted": {
+          "case_hash": "0c32807692f72fa77619b36f5ec2faa63e74ae77544e61c93c77fe717b1ce01b",
+          "case_id": 0,
+          "owner": "0xaea64aa44547b65f5b5a846a27df72d05c814c8f",
+          "plan": [
+            0,
+            1
+          ],
+          "receipt_hash": "25270e145384b77575be75ce377f0a0b51337b15c07cdd43190c967e2a2a5af4"
+        },
+        "retained": {
+          "attempt": 1,
+          "case_hash": "0c32807692f72fa77619b36f5ec2faa63e74ae77544e61c93c77fe717b1ce01b",
+          "decision": "COVERED",
+          "inspected_bytes": 2135,
+          "model": {
+            "matrix": [
+              [
+                "FULFILLS",
+                "DOES_NOT"
+              ],
+              [
+                "DOES_NOT",
+                "FULFILLS"
+              ]
+            ],
+            "whole_set": "COMPLETE"
+          },
+          "plan": {
+            "assignment": [
+              0,
+              1
+            ],
+            "complete": true
+          },
+          "prompt_hash": "7c2fa5338a01e038cf2d99b9f4fa77e85c9e55769a46e029dbd6dcd1229b38c6",
+          "schema": "scopecover-v1",
+          "truncated": false
+        }
+      }
+    },
+    "finalizations": [
+      {
+        "hash": "0x330c21ae67d2762881b09ca1187a161fb067aadbe58925e920f119fc6e1b42aa",
+        "successful": true,
+        "status": "FINALIZED",
+        "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x330c21ae67d2762881b09ca1187a161fb067aadbe58925e920f119fc6e1b42aa"
+      },
+      {
+        "hash": "0x07cf267227bc5c58fa39db4e26bf3f308679f6d6e8352adac67458b62b67f830",
+        "successful": true,
+        "status": "FINALIZED",
+        "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x07cf267227bc5c58fa39db4e26bf3f308679f6d6e8352adac67458b62b67f830"
+      }
+    ]
+  },
+  "localControlledOutputTests": 26,
+  "scope": "Supplied technical records/plans; no authentication of external events and no model accuracy benchmark.",
+  "additionalObservedOutcome": {
+    "hash": "0xc6b2aafedbb192fb195da17200e3b80342aac0a3adad4e3002e7d8407440883b",
+    "status": "FINALIZED",
+    "consensusOutcome": "undetermined",
+    "consensusResult": "MAJORITY_DISAGREE",
+    "description": "An additional unknown-evidence assessment did not reach consensus and did not store a third attempt. This is separate from the successful basic demonstration."
+  }
+}

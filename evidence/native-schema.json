@@ -1,0 +1,127 @@
+{
+  "name": "scopecover",
+  "checkedAt": "2026-12-03T00:31:34.063Z",
+  "rpc": "https://studio-dev.genlayer.com/api",
+  "chainId": 61997,
+  "sourceSha256": "fa0a84bd960c81186b6352a628e701d1a3f3437905bb6466ae319fe408529fca",
+  "schema": {
+    "ctor": {
+      "params": [],
+      "kwparams": {}
+    },
+    "methods": {
+      "accept_plan": {
+        "params": [
+          [
+            "case_id",
+            "int"
+          ],
+          [
+            "expected_receipt_hash",
+            "string"
+          ],
+          [
+            "plan_json",
+            "string"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": false,
+        "ret": "null",
+        "payable": false
+      },
+      "assess": {
+        "params": [
+          [
+            "case_id",
+            "int"
+          ],
+          [
+            "expected_case_hash",
+            "string"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": false,
+        "ret": "dict",
+        "payable": false
+      },
+      "cancel": {
+        "params": [
+          [
+            "case_id",
+            "int"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": false,
+        "ret": "null",
+        "payable": false
+      },
+      "get_accepted_plan": {
+        "params": [
+          [
+            "case_id",
+            "int"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": true,
+        "ret": "dict"
+      },
+      "get_attempt": {
+        "params": [
+          [
+            "case_id",
+            "int"
+          ],
+          [
+            "attempt",
+            "int"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": true,
+        "ret": "dict"
+      },
+      "get_case": {
+        "params": [
+          [
+            "case_id",
+            "int"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": true,
+        "ret": "dict"
+      },
+      "get_stats": {
+        "params": [],
+        "kwparams": {},
+        "readonly": true,
+        "ret": "dict"
+      },
+      "open_case": {
+        "params": [
+          [
+            "purpose",
+            "string"
+          ],
+          [
+            "requirements_json",
+            "string"
+          ],
+          [
+            "candidates_json",
+            "string"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": false,
+        "ret": "int",
+        "payable": false
+      }
+    }
+  },
+  "successful": true
+}

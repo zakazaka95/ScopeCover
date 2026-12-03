@@ -1,0 +1,25 @@
+{
+  "name": "scopecover",
+  "address": "0xc08A88F72D6cFD624896665CEce171f6d1509211",
+  "txHash": "0x39dfec5f20c0ec36141562a2624d3aa2765bc97dd4071020baaf6918a1ab82ad",
+  "chainId": 61997,
+  "rpc": "https://studio-dev.genlayer.com/api",
+  "account": "0xaEa64aa44547B65f5B5A846A27df72d05c814c8F",
+  "explorerUrl": "https://explorer-studio-dev.genlayer.com/address/0xc08A88F72D6cFD624896665CEce171f6d1509211",
+  "sourceSha256": "fa0a84bd960c81186b6352a628e701d1a3f3437905bb6466ae319fe408529fca",
+  "sourceFile": "ScopeCover.py",
+  "deployedAt": "2026-12-03T00:04:32.411Z",
+  "leaderOnly": false,
+  "value": "0",
+  "executionVerified": true,
+  "sourceComparison": "Complete source matches after CRLF/LF and edge-whitespace normalization",
+  "deployedSourceNormalizedSha256": "b764e9451b6ce44c7275f97a76608ceed700032fb515b2c51cb2d1cbd2fae457",
+  "stats": {
+    "cases": 3,
+    "max_attempts": 3,
+    "max_items": 8,
+    "max_prompt_bytes": 100000,
+    "schema": "scopecover-v1",
+    "version": "1.0.0"
+  }
+}
